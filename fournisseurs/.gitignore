@@ -1,0 +1,7 @@
+# Fichiers source bruts (donnees de contact fournisseurs) : a copier ici
+# localement pour relancer la fusion, jamais versionnes.
+input/*.xlsx
+input/*.xlsm
+# Artefacts intermediaires du pipeline (regenerables via les scripts) :
+# seul le classeur final dans output/ est versionne.
+output/_intermediate/
